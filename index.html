@@ -3,8 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>RestockIQ — Back in Stock Alerts Set Up in 1 Minute, No Code</title>
-  <meta name="description" content="RestockIQ turns out-of-stock demand into sales with a 1-minute, no-code back-in-stock alert. Flat $9/mo, no per-SMS fees, and a built-in 'what to restock first' insight." />
+  <title>Back in Stock Alerts in 1 Minute — RestockIQ</title>
+  <meta name="description" content="RestockIQ catches out-of-stock demand with a 1-minute, no-code back-in-stock alert. Flat $9/mo, no per-SMS fees, and a built-in restock insight." />
+  <link rel="canonical" href="https://restockiq.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Back in Stock Alerts in 1 Minute — RestockIQ" />
+  <meta property="og:description" content="RestockIQ catches out-of-stock demand with a 1-minute, no-code back-in-stock alert. Flat $9/mo, no per-SMS fees, and a built-in restock insight." />
+  <meta property="og:url" content="https://restockiq.com/" />
+  <meta property="og:image" content="https://restockiq.com/assets/og-image.png" />
+  <meta property="og:site_name" content="RestockIQ" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Back in Stock Alerts in 1 Minute — RestockIQ" />
+  <meta name="twitter:description" content="1-minute, no-code back-in-stock alerts. Flat $9/mo, no per-SMS fees." />
+  <meta name="twitter:image" content="https://restockiq.com/assets/og-image.png" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -168,6 +179,30 @@
     </div>
   </footer>
 
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://restockiq.com/#organization",
+        "name": "RestockIQ",
+        "url": "https://restockiq.com/",
+        "logo": "https://restockiq.com/assets/og-image.png",
+        "sameAs": ["https://github.com/muzitiger/restockiq-web"]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question","name": "Do I need a developer to set up RestockIQ?","acceptedAnswer": {"@type": "Answer","text": "No. RestockIQ uses Shopify's Theme App Embed. Enable it in the theme editor with one click — no code, no Liquid editing."}},
+          {"@type": "Question","name": "Are there per-SMS or overage fees?","acceptedAnswer": {"@type": "Answer","text": "No. Pro is one flat $9/mo with no per-SMS or per-preorder overage charges."}},
+          {"@type": "Question","name": "What does the restock insight show?","acceptedAnswer": {"@type": "Answer","text": "A one-line, zero-config ranking of which SKUs have the most people waiting, so you know what to reorder first."}},
+          {"@type": "Question","name": "Is it only for back-in-stock, or preorders too?","acceptedAnswer": {"@type": "Answer","text": "MVP focuses on back-in-stock. Preorders, variant-level control, and Klaviyo sync are on the roadmap after launch."}}
+        ]
+      }
+    ]
+  }
+  </script>
   <script src="app.js"></script>
 </body>
 </html>
